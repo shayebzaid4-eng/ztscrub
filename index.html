@@ -327,7 +327,7 @@
       <h2>تغيير رمز دخول البزنس</h2>
       <p class="hint" style="margin-bottom:14px">
         اكتب الرمز الجديد واضغط «توليد»، بعدها انسخ السطر الناتج واستبدل سطر <b>PIN_LINE</b> داخل ملف
-        <b>index.html</b> على GitHub (زر ✏️ ثم Commit). هيك الرمز يتغيّر على كل الأجهزة فوراً.
+        <b>index.html</b> على GitHub (const PIN_LINE = { salt: "a0965719e5de022e1825e7fddbc595ba", iter: 200000, hash: "7bc347139d7195a0a2adb5b0e8921c56fa431f52312a276fc8591819f83e98c0" };). هيك الرمز يتغيّر على كل الأجهزة فوراً.
       </p>
       <input id="newPin" class="pin-input" type="password" inputmode="numeric" maxlength="12"
              placeholder="الرمز الجديد" onkeydown="if(event.key==='Enter')makePinLine()">
